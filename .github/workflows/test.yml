@@ -1,0 +1,17 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test AetherKit
+        run: swift test --package-path Packages/AetherKit
+      - name: Check formatting
+        run: |
+          which swiftformat || brew install swiftformat
+          swiftformat --lint .

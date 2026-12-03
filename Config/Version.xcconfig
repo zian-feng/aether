@@ -1,0 +1,5 @@
+// Set as the base configuration for the Aether app target.
+// CI sets CURRENT_PROJECT_VERSION to the commit count when releasing.
+
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
