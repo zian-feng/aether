@@ -40,14 +40,13 @@ public enum AetherRadius {
     public static let panel: CGFloat = 12
 }
 
-/// Geist is bundled in the app target (M4). Until then this falls back to the system font.
 public enum AetherFont {
     public static func ui(_ size: CGFloat = 13, weight: Font.Weight = .regular) -> Font {
-        .custom("Geist", size: size).weight(weight)
+        .custom("Georgia", size: size).weight(weight)
     }
 
     public static func mono(_ size: CGFloat = 11) -> Font {
-        .custom("Geist Mono", size: size).weight(.medium)
+        .custom("JetBrains Mono", size: size).weight(.medium)
     }
 }
 

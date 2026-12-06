@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		621AFA7E30C30B0000344D96 /* AetherCore in Frameworks */ = {isa = PBXBuildFile; productRef = 621AFA7B30C30B0000344D96 /* AetherCore */; };
+		621AFA7F30C30B0000344D96 /* AetherDesign in Frameworks */ = {isa = PBXBuildFile; productRef = 621AFA7C30C30B0000344D96 /* AetherDesign */; };
+		621AFA8030C30B0000344D96 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 621AFA7D30C30B0000344D96 /* KeyboardShortcuts */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		620F788730C306CA00985464 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,7 +33,7 @@
 		620F787530C306CA00985464 /* Aether.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Aether.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		620F788630C306CA00985464 /* AetherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AetherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		620F789030C306CB00985464 /* AetherUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AetherUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		621AFA7730C309D900344D96 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Version.xcconfig; sourceTree = "<group>"; };
+		621AFA7730C309D900344D96 /* Config/Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Version.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -53,6 +59,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				621AFA7E30C30B0000344D96 /* AetherCore in Frameworks */,
+				621AFA7F30C30B0000344D96 /* AetherDesign in Frameworks */,
+				621AFA8030C30B0000344D96 /* KeyboardShortcuts in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,7 +85,7 @@
 		620F786C30C306C900985464 = {
 			isa = PBXGroup;
 			children = (
-				621AFA7730C309D900344D96 /* Version.xcconfig */,
+				621AFA7730C309D900344D96 /* Config/Version.xcconfig */,
 				620F787730C306CA00985464 /* Aether */,
 				620F788930C306CA00985464 /* AetherTests */,
 				620F789330C306CB00985464 /* AetherUITests */,
@@ -114,6 +123,9 @@
 			);
 			name = Aether;
 			packageProductDependencies = (
+				621AFA7B30C30B0000344D96 /* AetherCore */,
+				621AFA7C30C30B0000344D96 /* AetherDesign */,
+				621AFA7D30C30B0000344D96 /* KeyboardShortcuts */,
 			);
 			productName = Aether;
 			productReference = 620F787530C306CA00985464 /* Aether.app */;
@@ -278,7 +290,7 @@
 /* Begin XCBuildConfiguration section */
 		620F789830C306CB00985464 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 621AFA7730C309D900344D96 /* Version.xcconfig */;
+			baseConfigurationReference = 621AFA7730C309D900344D96 /* Config/Version.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -342,7 +354,7 @@
 		};
 		620F789930C306CB00985464 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 621AFA7730C309D900344D96 /* Version.xcconfig */;
+			baseConfigurationReference = 621AFA7730C309D900344D96 /* Config/Version.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
@@ -573,19 +585,37 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 3.1.0;
+				kind = upToNextMinorVersion;
+				minimumVersion = 2.2.0;
 			};
 		};
 		621AFA7A30C30ABE00344D96 /* XCRemoteSwiftPackageReference "Defaults" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/sindresorhus/Defaults";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 9.0.9;
+				kind = upToNextMinorVersion;
+				minimumVersion = 9.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		621AFA7B30C30B0000344D96 /* AetherCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 621AFA7830C30A7F00344D96 /* XCLocalSwiftPackageReference "Packages/AetherKit" */;
+			productName = AetherCore;
+		};
+		621AFA7C30C30B0000344D96 /* AetherDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 621AFA7830C30A7F00344D96 /* XCLocalSwiftPackageReference "Packages/AetherKit" */;
+			productName = AetherDesign;
+		};
+		621AFA7D30C30B0000344D96 /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 621AFA7930C30AA800344D96 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 620F786D30C306C900985464 /* Project object */;
 }
