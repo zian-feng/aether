@@ -30,7 +30,6 @@ struct ChatBarView: View {
             HintBar(
                 [
                     .init("↩", label: "send"),
-                    .init("⌘1", "⌘2", label: "switch"),
                     .init("⇧⌘N", label: "private"),
                 ],
                 trailing: chat.conversation.isPrivate ? "Private chat · not saved" : "No chat open"
@@ -54,7 +53,7 @@ struct ProviderMenu: View {
             HStack(spacing: 6) {
                 Circle().fill(AetherColor.accent).frame(width: 6, height: 6)
                 Text(chat.provider.displayName)
-                    .font(AetherFont.ui(13, weight: .medium))
+                    .font(AetherFont.ui(14, weight: .medium))
                     .foregroundStyle(AetherColor.textPrimary)
                 Image(systemName: "chevron.down")
                     .font(.system(size: 9, weight: .semibold))

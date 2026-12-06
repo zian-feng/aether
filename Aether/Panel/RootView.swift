@@ -11,7 +11,7 @@ struct RootView: View {
     var body: some View {
         Group {
             if chat.hasMessages {
-                ChatPanelView(chat: chat)
+                ChatPanelView(chat: chat, onHide: onHide)
             } else {
                 ChatBarView(chat: chat)
             }
@@ -19,10 +19,6 @@ struct RootView: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .background(.thickMaterial)
         .clipShape(RoundedRectangle(cornerRadius: AetherRadius.panel))
-        .overlay(
-            RoundedRectangle(cornerRadius: AetherRadius.panel)
-                .strokeBorder(AetherColor.borderHairline, lineWidth: 1)
-        )
         .onExitCommand(perform: onHide) // Esc
         .onChange(of: chat.hasMessages) { _, expanded in
             onExpandedChange(expanded)

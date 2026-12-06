@@ -24,7 +24,7 @@ struct AetherCommands: Commands {
 
     var body: some Commands {
         CommandGroup(replacing: .newItem) {
-            Button("New Chat") {
+            Button("New Chat") { 
                 appDelegate.chat.newChat()
                 appDelegate.panel.show()
             }

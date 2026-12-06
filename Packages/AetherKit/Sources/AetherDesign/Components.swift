@@ -12,13 +12,6 @@ public struct KeyChip: View {
         Text(label)
             .font(AetherFont.mono(11))
             .foregroundStyle(AetherColor.textSecondary)
-            .padding(.horizontal, 5)
-            .padding(.vertical, 1)
-            .background(Color.primary.opacity(0.07), in: RoundedRectangle(cornerRadius: AetherRadius.chip))
-            .overlay(
-                RoundedRectangle(cornerRadius: AetherRadius.chip)
-                    .strokeBorder(AetherColor.borderStrong, lineWidth: 1)
-            )
     }
 }
 
@@ -56,10 +49,10 @@ public struct HintBar: View {
                 Text(trailing)
             }
         }
-        .font(AetherFont.ui(11))
+        .font(AetherFont.mono(11))
         .foregroundStyle(AetherColor.textSecondary)
         .padding(.horizontal, 14)
-        .frame(height: 32)
+        .frame(height: 28)
         .background(Color.primary.opacity(0.04))
         .overlay(alignment: .top) {
             Rectangle().fill(AetherColor.borderHairline).frame(height: 1)
